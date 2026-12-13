@@ -1,7 +1,12 @@
 # 📝 Tasksplit
-https://task-split02-9q84.vercel.app
+
+[![CI](https://github.com/wongsarat7006-lang/TaskSplit02/actions/workflows/ci.yml/badge.svg)](https://github.com/wongsarat7006-lang/TaskSplit02/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Live demo:** https://task-split02-9q84.vercel.app
 
 > **ระบบจัดการและแบ่งส่วนงานที่ออกแบบมาเพื่อเพิ่มประสิทธิภาพในการทำงานร่วมกัน**
+> วิชา DevOps 227302
 
 ---
 
@@ -12,11 +17,9 @@ https://task-split02-9q84.vercel.app
 | `67021253` | นายวีรกร วงศ์ษารัฐ | 🎯 Developer / Project Lead |
 | `67020847` | นายชิษณุพงศ์ วงค์สูน | 🎨 Developer / UI Design |
 | `67020746` | นายกฤตเมธ ป้องตัน | ✅ Developer / Quality Assurance |
+| `67026089` | นายพฤทธิพร เถื่อนคุ้ม | 👨‍💻 Developer |
 
 ---
-วิชา DevOps 227302
-67026089 พฤทธิพร เถื่อนคุ้ม
-67021253 วีรกร วงศ์ษารัฐ
 
 ## 🚀 เกี่ยวกับโปรเจค (About Project)
 
@@ -31,10 +34,11 @@ Tasksplit เป็นระบบจัดการงานที่ช่ว�
 
 ### 1) สร้างไฟล์ `.env.local`
 
-คัดลอก `.env.example` แล้วสร้างเป็น `.env.local` จากนั้นใส่ค่าจาก Supabase:
+คัดลอก `.env.example` แล้วสร้างเป็น `.env.local` จากนั้นใส่ค่าจาก Supabase (Project Settings → API):
 
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+- `SUPABASE_SERVICE_ROLE_KEY` — ใช้เฉพาะใน API routes ฝั่ง server (`src/app/api/admin/*`) **ห้าม commit ค่าจริงหรือเปิดเผยฝั่ง client เด็ดขาด** คีย์นี้ bypass RLS ทั้งหมด
 
 ### 2) ติดตั้งและรัน
 
@@ -81,8 +85,7 @@ npm run dev
 
 ## 📞 ติดต่อ (Contact)
 
-- 📧 Email: [your-email@example.com](mailto:your-email@example.com)
-- 🌐 Website: [https://github.com/wongsarat7006-lang/TaskSplit02](https://github.com/wongsarat7006-lang/TaskSplit02)
+- 🌐 Repository: [github.com/wongsarat7006-lang/TaskSplit02](https://github.com/wongsarat7006-lang/TaskSplit02)
 - 💬 Issues: [GitHub Issues](https://github.com/wongsarat7006-lang/TaskSplit02/issues)
 
 ---
